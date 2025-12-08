@@ -1,7 +1,7 @@
 import { defineNuxtConfig } from '@nuxt/bridge'
 
-const name = 'Janet Doe'
-const dates = 'July 29th 1958 - Jan 4th 2021'
+const name = 'Hunter Reed'
+const dates = 'March 25th 1999 - November 17th 2025'
 
 export default defineNuxtConfig ({
   bridge: false,
