@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "@nuxt/bridge": "npm:@nuxt/bridge-edge",
-    "jimp": "^0.22.10",
+    "jimp": "^1.6.0",
     "sass": "^1.66.1",
     "sass-loader": "^10.4.1"
   }
