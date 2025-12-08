@@ -9,17 +9,7 @@
       <p><em>Friday 5th December 2025</em> at Cochran's Funeral Home in Livingston, TX.
       <h2>Visitation <span>1:00pm</span></h2>
       <ul class="fa-ul">
-        <ListItem>Service starts at 10:30am at Church Address</ListItem>
-        <ListItem>Entrance music: And Can It Be</ListItem>
-        <ListItem>Scripture reading</ListItem>
-        <ListItem>Welcome &amp; Opening Prayer</ListItem>
-        <ListItem>Song: Goodness of God</ListItem>
-        <ListItem>Tributes - Family &amp; Friends</ListItem>
-        <ListItem>Few moments of quiet</ListItem>
-        <ListItem>Short message</ListItem>
-        <ListItem>Prayer of Commendation</ListItem>
-        <ListItem>Closing prayer &amp; Grace blessing</ListItem>
-        <ListItem>Exit music: New Wine</ListItem>
+        <ListItem>Family and friends are invited to pay their respects prior to the service.</ListItem>
       </ul>
       <h2>Celebration of Life <span>12:00pm</span></h2>
       <ul class="fa-ul">
