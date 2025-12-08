@@ -1,1 +1,0 @@
-window.__NUXT__=(function(a){return {staticAssetsBase:"\u002F_nuxt\u002Fstatic\u002F1765163094",layout:"default",error:a,serverRendered:true,routePath:"\u002Forder-of-service",config:{name:"Hunter Reed",dates:"March 25th 1999 - November 17th 2025",_app:{basePath:"\u002F",assetsPath:"\u002F_nuxt\u002F",cdnURL:a}}}}(null));
