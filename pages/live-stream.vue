@@ -8,10 +8,8 @@
       <h1 class="title">Funeral Service Recording</h1>
       <p>Watch the recording of Hunter's funeral service below.</p>
 
-      <div class="video-container">
+      <div class="video-wrapper">
         <iframe
-          width="100%"
-          height="100%"
           src="https://www.youtube.com/embed/dEKNqQiMLFY"
           title="Hunter's Funeral Service"
           frameborder="0"
@@ -29,21 +27,27 @@ export default {}
 </script>
 
 <style lang="scss" scoped>
-.video-container {
-  position: relative;
-  padding-bottom: 56.25%; /* 16:9 aspect ratio */
-  height: 0;
-  overflow: hidden;
-  max-width: 100%;
-  background: #000;
+.video-wrapper {
   margin: 2rem 0;
+  width: 100%;
+  max-width: 100%;
 }
 
-.video-container iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
+.video-wrapper iframe {
   width: 100%;
-  height: 100%;
+  height: 450px;
+  border: none;
+}
+
+@media screen and (max-width: 800px) {
+  .video-wrapper iframe {
+    height: 300px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .video-wrapper iframe {
+    height: 600px;
+  }
 }
 </style>
